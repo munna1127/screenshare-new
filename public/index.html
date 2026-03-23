@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tomar Ji App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center glass">
+  <h1>🔥 Tomar Ji Screen Share</h1>
+
+  <button onclick="createRoom()">🆕 Create Room</button>
+
+  <br><br>
+
+  <input id="roomInput" placeholder="Enter Room ID">
+  <button onclick="joinRoom()">🔗 Join Room</button>
+</div>
+
+<script>
+function createRoom() {
+  const roomId = Math.random().toString(36).substring(2, 8);
+  alert("Room ID: " + roomId);
+  window.location.href = "/room.html?room=" + roomId;
+}
+
+function joinRoom() {
+  const room = document.getElementById("roomInput").value;
+  if (!room) return alert("Enter Room ID");
+  window.location.href = "/room.html?room=" + room;
+}
+</script>
+
+</body>
+</html>

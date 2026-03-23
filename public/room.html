@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="title">🚀 Tomar Ji Live Room</h2>
+<p id="roomId"></p>
+
+<div id="videos" class="video-grid"></div>
+
+<div class="controls glass">
+  <button onclick="startCamera()">🎥 Camera</button>
+  <button onclick="toggleCamera()" id="camBtn">❌ Camera OFF</button>
+  <button onclick="toggleMute()" id="micBtn">🎤 Mic ON</button>
+  <button onclick="startShare()">📺 Share</button>
+</div>
+
+<div class="chat glass">
+  <div id="messages"></div>
+  <input id="msgInput" placeholder="Message">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/app.js"></script>
+
+</body>
+</html>
